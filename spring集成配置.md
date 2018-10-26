@@ -1,7 +1,7 @@
 # spring中bean的配置：
     <bean id="delayScheduleService" class="com.lehoon.delay.DelayScheduleService" init-method="init" destroy-method="shutdown" scope="singleton">
         <property name="threadPoolExecutor">
-            <bean class="com.finesys.delay.FixThreadPoolExecutor" destroy-method="shutdown">
+            <bean class="com.lehoon.delay.FixThreadPoolExecutor" destroy-method="shutdown">
                 <constructor-arg value="${delay.threadPool.corePoolSize}" />
                 <constructor-arg value="${delay.threadPool.pool.maximumPoolSize}" />
                 <constructor-arg value="${delay.threadPool.pool.keepAliveSecond}" />
