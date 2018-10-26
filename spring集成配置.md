@@ -25,6 +25,7 @@ delay.threadPool.pool.keepAliveSecond=300
 1、继承AbstractDelayedTask，实现process函数。
 
 public class DelayTask extends AbstractDelayedTask {
+
     //默认10秒后执行任务
     public DelayTask () {
         super("delay task 0001.", 10);
