@@ -47,7 +47,9 @@ public class DelayTask extends AbstractDelayedTask {
 
 `
    @Autowired
+
    DelayScheduleService delayScheduleService;
+
    delayScheduleService.put(new DelayTask());
 `
 
