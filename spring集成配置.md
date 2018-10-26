@@ -10,8 +10,14 @@
     </bean>
 # 任务调度线程池配置参数：
 
+//线程池大小
+
 delay.threadPool.corePoolSize=5
+
+//线程池最大数量
+
 delay.threadPool.pool.maximumPoolSize=10
+
 delay.threadPool.pool.keepAliveSecond=300
 
 # 需要增加延迟调度任务代码：
