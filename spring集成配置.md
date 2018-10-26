@@ -24,7 +24,6 @@ delay.threadPool.pool.keepAliveSecond=300
 ## 实现自定义的延迟任务
 1、继承AbstractDelayedTask，实现process函数。
 
-`
 public class DelayTask extends AbstractDelayedTask {
     //默认10秒后执行任务
     public DelayTask () {
@@ -41,15 +40,13 @@ public class DelayTask extends AbstractDelayedTask {
         return true;
     }
 }
-`
+
 
 2、增加延迟任务到延迟任务队列
 
-`
+
    @Autowired
-
    DelayScheduleService delayScheduleService;
-
    delayScheduleService.put(new DelayTask());
-`
+
 
